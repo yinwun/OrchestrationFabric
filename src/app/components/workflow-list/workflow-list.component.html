@@ -1,0 +1,33 @@
+<div class="workflow-container">
+  <div class="header">
+    <button class="btn btn-secondary" (click)="onImport()">Import</button>
+    <h1>Workflows</h1>
+    <button class="btn btn-primary" (click)="onNew()">New</button>
+  </div>
+
+  <table class="workflow-table">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Version</th>
+        <th>Modified</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (workflow of workflows; track workflow.id) {
+        <tr>
+          <td class="name-cell">{{ workflow.name }}</td>
+          <td class="version-cell">v{{ workflow.version }}</td>
+          <td class="date-cell">{{ formatDate(workflow.modified) }}</td>
+          <td class="actions-cell">
+            <button class="btn btn-sm" (click)="onEdit(workflow)">Edit</button>
+            <button class="btn btn-sm btn-danger" (click)="onDelete(workflow)">Delete</button>
+            <button class="btn btn-sm" (click)="onDeploy(workflow)">Deploy</button>
+            <button class="btn btn-sm" (click)="onDownload(workflow)">Download</button>
+          </td>
+        </tr>
+      }
+    </tbody>
+  </table>
+</div>
