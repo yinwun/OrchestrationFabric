@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm list *)",
+      "Bash(npm --version)",
+      "Bash(npm install *)",
+      "Bash(mkdir -p frontend)",
+      "Bash(npx -y @angular/cli@latest new bpmn-frontend --skip-git --skip-tests --routing --style=scss --ssr=false --standalone)",
+      "Bash(npx ng *)",
+      "Bash(mvn compile *)",
+      "Read(//usr/local/bin/**)",
+      "Read(//opt/homebrew/bin/**)",
+      "Bash(npm start *)",
+      "WebFetch(domain:demo.bpmn.io)",
+      "Bash(pkill -f \"ng serve\")",
+      "Bash(curl -s http://localhost:4200)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:4200)",
+      "Bash(xargs kill *)",
+      "WebFetch(domain:www.cnblogs.com)",
+      "WebSearch",
+      "Bash(ng version *)",
+      "Bash(npx -y @angular/cli@latest new bpmn-frontend --defaults --skip-git --skip-tests --style=scss --routing=false --ssr=false)",
+      "Bash(npm run *)",
+      "Bash(curl -s -I http://localhost:4200/main.js)",
+      "Bash(curl -s http://localhost:4200/main.js)",
+      "Bash(curl -s \"http://localhost:4200/@fs/Users/nickyl/Developer/Sandbox/bpmn/frontend/bpmn-frontend/.angular/cache/21.2.7/bpmn-frontend/vite/deps/bpmn-js.js\")",
+      "Bash(curl -s -I \"https://unpkg.com/bpmn-js@18.14.0/dist/assets/bpmn-js.css\")",
+      "Bash(curl -s -I http://localhost:4200/assets/bpmn-font/font/bpmn.woff)",
+      "Bash(curl -s \"https://api.github.com/users/yinwun/repos\")",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}
